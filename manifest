@@ -1405,6 +1405,13 @@ repository = {
          }
       }
    },
+   clavius = {
+      ["dev-1"] = {
+         {
+            arch = "rockspec"
+         }
+      }
+   },
    cldr = {
       ["dev-0"] = {
          {
