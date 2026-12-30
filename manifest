@@ -21663,6 +21663,13 @@ repository = {
          }
       }
    },
+   yieldto = {
+      ["scm-1"] = {
+         {
+            arch = "rockspec"
+         }
+      }
+   },
    ["yode-nvim"] = {
       ["scm-1"] = {
          {
